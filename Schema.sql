@@ -1,4 +1,4 @@
---Sequence --
+--Sequence cereation --
 
 CREATE SEQUENCE IF NOT EXISTS public.bookings_id_seq
     INCREMENT 1
